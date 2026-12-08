@@ -1,2 +1,4 @@
 # Local tooling, not part of the site
 .claude
+*.py
+alosanar_scraped_text.txt
